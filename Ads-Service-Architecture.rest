@@ -1,1 +1,0 @@
-AdsService architecture:
